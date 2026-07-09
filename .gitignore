@@ -1,0 +1,8 @@
+.DS_Store
+outputs/
+work/
+*.log
+*.tmp
+*.swp
+.idea/
+.vscode/
